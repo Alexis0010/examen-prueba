@@ -18,6 +18,7 @@ public class Main {
         sc.nextLine();
         return cantidad;
     }
+    public static int miEdad=18;
 
     public static double cambiarMoneda(double cantidad) {
         System.out.println("dime que moneda quieres(libra,dolar,yen)");
